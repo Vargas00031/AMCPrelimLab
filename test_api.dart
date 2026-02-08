@@ -3,7 +3,7 @@ import 'package:http/http.dart' as http;
 
 void main() async {
   const apiKey = 'AIzaSyDomYO6zwesCo3gXG1lHbHdZC7dtsDXzn8';
-  const apiUrl = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent';
+  const apiUrl = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent';
   
   final requestBody = {
     'contents': [
