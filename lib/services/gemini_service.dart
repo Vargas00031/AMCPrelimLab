@@ -4,7 +4,7 @@ import 'package:quadtalk/models/chat_message.dart';
 
 class GeminiService {
   // 2. IMPORTANT: Replace with your actual API key, preferably from a secure source.
-  static const String apiKey = 'AIzaSyB25HxpCa35CEKo83Htv3t2Q2KSKwL3dYU';
+  static const String apiKey = '';
   static const String apiUrl =
       'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent'; // Using Gemini 2.0 Flash for latest capabilities
 
